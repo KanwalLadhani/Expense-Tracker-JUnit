@@ -58,4 +58,4 @@ mvn exec:java
 
 ---
 
-**Author:** [Kanwal Ladhani](https://github.com/KanwalLadhani) | [LinkedIn](https://linkedin.com/in/kanwalladhani)
+**Author:** [Kanwal Ladhani](https://github.com/KanwalLadhani) | [LinkedIn](https://linkedin.com/in/kanwal-ladhani)
