@@ -11,17 +11,15 @@ The previous version of this app mixed business logic (calculations, validation)
 This version extracts that logic into a new, pure Java class — **`ExpenseService`** — with zero database dependency. That separation is what makes the 16 unit tests in this repo possible.
 
 ## Architecture
+
 src/main/java/
 
 ├── Transaction.java        → Data model
-
 ├── ExpenseService.java     → Business logic (validation, calculations, filtering) — fully unit tested
-
 ├── DatabaseManager.java    → SQLite data access layer
-
 └── ExpenseApp.java         → Swing GUI
-src/test/java/
 
+src/test/java/
 └── ExpenseServiceTest.java → 16 JUnit 5 tests covering ExpenseService
 
 ## What's tested
