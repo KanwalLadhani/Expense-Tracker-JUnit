@@ -15,11 +15,15 @@ This version extracts that logic into a new, pure Java class — **`ExpenseServi
 src/main/java/
 
 ├── Transaction.java        → Data model
+
 ├── ExpenseService.java     → Business logic (validation, calculations, filtering) — fully unit tested
+
 ├── DatabaseManager.java    → SQLite data access layer
+
 └── ExpenseApp.java         → Swing GUI
 
 src/test/java/
+
 └── ExpenseServiceTest.java → 16 JUnit 5 tests covering ExpenseService
 
 ## What's tested
